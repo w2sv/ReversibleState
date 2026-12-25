@@ -2,7 +2,7 @@
 kotlin = "2.4.21"
 kotlinx-coroutines = "1.11.0"
 ktlint = "14.2.0"
-versionCatalogUpdate = "1.1.2"
+versionCatalogUpdate = "1.1.3"
 
 [libraries]
 cash-turbine = "app.cash.turbine:turbine:1.2.1"
